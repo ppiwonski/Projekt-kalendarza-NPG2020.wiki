@@ -52,6 +52,19 @@ Z poważaniem
 
 ***
 
+3.Mail z dnia 27.04.2020 (do bauer@agh.edu.pl)
+
+Powiadomienie wykładowcy o braku kontaktu z prowadzącym. Prośba o materiały dodatkowe na temat języka Python.
+
+
+> Szanowny Panie,
+Zwracam się z pytanie czy w naszym projekcie (aplikacja kalendarza) dobrym podejściem jest oparcie funkcjonalności dodawania wydarzenia na strukturze danych jakim są klasy?
+Proponowaną przez funkcjonalnością jest odliczanie dni do danego wydarzenia. wykorzystując biblioteki pythona funkcja liczyła by różnicę dni między dniem dzisiejszym, a wybraną datą.
+Stworzyliśmy wykres gantta, w którym mamy pokrótce pokazane gdzie chcemy tworzyć funkcje a gdzie korzystać z klas. Przesyłam Panu zrzuty ekrany wykresu i listy zadań.
+Proszę o odpowiedź czy przyjęta przez nas koncepcja jest poprawna.
+Z poważaniem
+
+***
 
 
 
