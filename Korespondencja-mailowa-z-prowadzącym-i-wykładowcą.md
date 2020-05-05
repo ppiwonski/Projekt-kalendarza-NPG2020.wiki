@@ -22,7 +22,7 @@ Drugą sprawą z jaką się do Pana zwracam jest problem z skontaktowaniem się 
 Mam jeszcze pytanie czy w tytule podawać grupę w taki sposób jak podałem czy  wpisywać grupę dziekanatową w naszym 
 przypadku gr5?
 Z wyrazami szacunku
-Piotr Piwoński> 
+Piotr Piwoński 
 
 
 ***
@@ -34,7 +34,7 @@ Powiadomienie wykładowcy o braku kontaktu z prowadzącym. Prośba o materiały 
 Zwracam się w sprawie braku odpowiedzi od naszego prowadzącego(p. Kadłuczki). Podał nam maila na którego mamy się z nim kontaktować w sprawie NPG, ale po napisaniu do niego  maila nie otrzymałem odpowiedzi.
 Pisałem m. in. w sprawie braku kontaktu z jednym z członków mojego zespołu (Zuzanna Zielińska     zzielinska@student.agh.edu.pl). Próbowaliśmy się z nią skontaktować różnymi platformami, nawet telefonicznie, ale nie ma od niej żadnego odzewu.
 Piszę do  Pana także sprawie tutoriali do pythona. Wspominał Pan na jednym z wykładów, że może Pan udzielić takiej pomocy.
-Mój zespół ma temat aplikacji kalendarza, w głównej mierze chodzi nam o pomoce do struktur, interfejsu oraz zapisu. Oczywiście jeśli ma Pan jakiś szerszy tutorial to na pewno go przestudiujemy.> 
+Mój zespół ma temat aplikacji kalendarza, w głównej mierze chodzi nam o pomoce do struktur, interfejsu oraz zapisu. Oczywiście jeśli ma Pan jakiś szerszy tutorial to na pewno go przestudiujemy.
 
 Odpowiedź z dnia 29.04.2020
 
@@ -46,6 +46,6 @@ https://www.learnpython.org/
 https://www.guru99.com/python-tutorials.html
 https://realpython.com/
 Jeżeli chcielibyście Państwo skonsultować ze mną jakieś elementy projektu proszę o kontakt.
-Z poważaniem> 
+Z poważaniem
 
 
