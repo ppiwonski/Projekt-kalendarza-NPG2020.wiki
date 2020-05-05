@@ -1,4 +1,5 @@
 1. Mail z dnia 16.04.2020 (do pkad.inpg@gmail.com)
+
 Próba kontaktu z prowadzącym  pytanie o rozwiązanie problemu z komunikacją oraz pytanie o szczegóły projektu.
 
 >Szanowny Panie,
@@ -28,6 +29,7 @@ Piotr Piwoński
 ***
 
 2.Mail z dnia 27.04.2020 (do bauer@agh.edu.pl)
+
 Powiadomienie wykładowcy o braku kontaktu z prowadzącym. Prośba o materiały dodatkowe na temat języka Python.
 
 > Szanowny Panie,
