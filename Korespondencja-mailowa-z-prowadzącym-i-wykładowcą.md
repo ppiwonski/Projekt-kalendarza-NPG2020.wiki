@@ -1,5 +1,6 @@
-1. Mail z dnia 16.04.2020
+1. Mail z dnia 16.04.2020 (do pkad.inpg@gmail.com)
 Próba kontaktu z prowadzącym  pytanie o rozwiązanie problemu z komunikacją oraz pytanie o szczegóły projektu.
+
 >Szanowny Panie,
 Na wstępie chciałbym podać skład i temat realizowanego przez mój zespół.
 Skład:
@@ -25,4 +26,26 @@ Piotr Piwoński>
 
 
 ***
+
+2.Mail z dnia 27.04.2020 (do bauer@agh.edu.pl)
+Powiadomienie wykładowcy o braku kontaktu z prowadzącym. Prośba o materiały dodatkowe na temat języka Python.
+
+> Szanowny Panie,
+Zwracam się w sprawie braku odpowiedzi od naszego prowadzącego(p. Kadłuczki). Podał nam maila na którego mamy się z nim kontaktować w sprawie NPG, ale po napisaniu do niego  maila nie otrzymałem odpowiedzi.
+Pisałem m. in. w sprawie braku kontaktu z jednym z członków mojego zespołu (Zuzanna Zielińska     zzielinska@student.agh.edu.pl). Próbowaliśmy się z nią skontaktować różnymi platformami, nawet telefonicznie, ale nie ma od niej żadnego odzewu.
+Piszę do  Pana także sprawie tutoriali do pythona. Wspominał Pan na jednym z wykładów, że może Pan udzielić takiej pomocy.
+Mój zespół ma temat aplikacji kalendarza, w głównej mierze chodzi nam o pomoce do struktur, interfejsu oraz zapisu. Oczywiście jeśli ma Pan jakiś szerszy tutorial to na pewno go przestudiujemy.> 
+
+Odpowiedź z dnia 29.04.2020
+
+> Szanowny Panie,
+Nie wiem co dzieje się z dr. Kadłuczką postaram się to ustalić.
+Jeżeli chodzi o brak kontaktu z koleżanką proszę zaznaczyć w dokumentacji, że nie uwzględniacie jej w wykonywaniu projektu z powodu braku kontaktu. Proszę pamiętać, że na tym przedmiocie nacisk kładziemy na pracy grupowej nie na programowaniu.
+Ogólne tutoriale do pythona to:
+https://www.learnpython.org/
+https://www.guru99.com/python-tutorials.html
+https://realpython.com/
+Jeżeli chcielibyście Państwo skonsultować ze mną jakieś elementy projektu proszę o kontakt.
+Z poważaniem> 
+
 
