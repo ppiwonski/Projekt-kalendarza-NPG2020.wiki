@@ -48,4 +48,8 @@ https://realpython.com/
 Jeżeli chcielibyście Państwo skonsultować ze mną jakieś elementy projektu proszę o kontakt.
 Z poważaniem
 
+***
+
+
+
 
