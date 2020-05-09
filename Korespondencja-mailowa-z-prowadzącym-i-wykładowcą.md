@@ -25,6 +25,18 @@ przypadku gr5?
 Z wyrazami szacunku
 Piotr Piwoński 
 
+Odpowiedź z dnia 09.05.2020r.
+
+> Dzień dobry,
+Przepraszam za brak odpowiedzi, ale Państwa mail odznaczył mi się stąd dopiero teraz wróciłem do niego przy przeglądzie repozytorium Githuba.
+Odnośnie funkcjonalności, to proponują ją Państwo w ramach ustaleń zespołu (kalendarz może być dla specyficznego użytkownika lub powielać pewne rozwiązania komercyjne).
+Paradoksalnie istotniejszy dla mnie jest sposób organizacji pracy zespołu i poprawność działania niż sam efekt finalny w postaci oprogramowania.
+Przykład specyfikacji projektu (bardziej z Inżynierii oprogramowania), który można w pewnym zakresie wykorzystać w projekcie:
+https://github.com/ProjektKoncowyWSEI/Exam/wiki/01.-Karta-projektu
+Odnośnie drugiej kwestii - to mam do dyspozycji tylko ten adres mailowy p. Zielińskiej. Należy założyć, że realizują Państwo projekt w grupie 3 osobowej.
+Konsekwencją może być ograniczona funkcjonalność aplikacji.
+Z poważaniem
+Piotr Kadłuczka
 
 ***
 
@@ -63,6 +75,18 @@ Proponowaną przez funkcjonalnością jest odliczanie dni do danego wydarzenia. 
 Stworzyliśmy wykres gantta, w którym mamy pokrótce pokazane gdzie chcemy tworzyć funkcje a gdzie korzystać z klas. Przesyłam Panu zrzuty ekrany wykresu i listy zadań.
 Proszę o odpowiedź czy przyjęta przez nas koncepcja jest poprawna.
 Z poważaniem
+
+Odpowiedź z dnia 07.05.2020r.
+
+> Dzień dobry,
+Nie wiem czy moja odpowiedź Państwa zadowoli:
+1. Jeśli chodzi  o ekspresję języka programowania - to tak.
+2. W zakresie inżynierii oprogramowania - przydałby się diagram klas - wtedy można powiedzieć coś o jednorodności projektu.
+3. W zakresie organizacji projektu - to pytanie nie do mnie - w zależności od wdrożonej metodyki zarządzania projektem przewidziane są pewne role.
+Ja w projekcie nie pełnię żadnej roli (obserwator = właściciel firmy informatycznej, który patrzy tylko na koszty, termin i liczy swój zysk).
+W najbliższym czasie dokonam omówienia organizacji projektu, ale czekam aż wykład osiągnie istotne tematy metodyki i zarządzania - w tym narzędzia GIT, SVN.
+Z poważaniem
+Piotr Kadłuczka
 
 ***
 
