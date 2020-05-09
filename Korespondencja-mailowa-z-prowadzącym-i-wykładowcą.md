@@ -80,9 +80,9 @@ Odpowiedź z dnia 07.05.2020r.
 
 > Dzień dobry,
 Nie wiem czy moja odpowiedź Państwa zadowoli:
-1. Jeśli chodzi  o ekspresję języka programowania - to tak.
-2. W zakresie inżynierii oprogramowania - przydałby się diagram klas - wtedy można powiedzieć coś o jednorodności projektu.
-3. W zakresie organizacji projektu - to pytanie nie do mnie - w zależności od wdrożonej metodyki zarządzania projektem przewidziane są pewne role.
+> 1. Jeśli chodzi  o ekspresję języka programowania - to tak.
+> 2. W zakresie inżynierii oprogramowania - przydałby się diagram klas - wtedy można powiedzieć coś o jednorodności projektu.
+> 3. W zakresie organizacji projektu - to pytanie nie do mnie - w zależności od wdrożonej metodyki zarządzania projektem przewidziane są pewne role.
 Ja w projekcie nie pełnię żadnej roli (obserwator = właściciel firmy informatycznej, który patrzy tylko na koszty, termin i liczy swój zysk).
 W najbliższym czasie dokonam omówienia organizacji projektu, ale czekam aż wykład osiągnie istotne tematy metodyki i zarządzania - w tym narzędzia GIT, SVN.
 Z poważaniem
