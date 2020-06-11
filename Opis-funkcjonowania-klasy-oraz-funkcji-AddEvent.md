@@ -8,11 +8,8 @@ Podczas iterowania po utworzonych obiektach i potrzebie "dostania się" do poszc
 
 
     for el in event:
-
        el.name_event # dostęp do nazwy wydarzenia
-
        el.place_event #dostęp do miejsca wydarzenia
-
        el.date_event #dostęp do daty wydarzenia
 
 
