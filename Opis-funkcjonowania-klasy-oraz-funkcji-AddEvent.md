@@ -13,7 +13,7 @@ Podczas iterowania po utworzonych obiektach i potrzebie "dostania się" do poszc
 
      el.place_event #dostęp do miejsca wydarzenia
 
-     el.date_event #dostęp do daty wydarzenia`
+     el.date_event #dostęp do daty wydarzenia
 
 
 
