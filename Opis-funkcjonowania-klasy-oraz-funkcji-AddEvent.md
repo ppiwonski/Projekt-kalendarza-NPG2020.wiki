@@ -7,12 +7,11 @@ Ponadto funkcja ta dodaje utworzony obiekt klasy do listy event. Rozwiązanie to
 Podczas iterowania po utworzonych obiektach i potrzebie "dostania się" do poszczególnego atrybutu należy używać nazw kwalifikowanych, np.:
 
 `for el in event:
+     el.name_event # dostęp do nazwy wydarzenia
 
-     el.name_event = new_edit_event_name
+     el.place_event #dostęp do miejsca wydarzenia
 
-     el.place_event = new_edit_event_place
-
-     el.date_event`
+     el.date_event #dostęp do daty wydarzenia`
 
 
   Funkcja [CoutdownDays](https://github.com/ppiwonski/Projekt-kalendarza-NPG2020/blob/master/Class.py) pozwala na odliczanie dni do wybranego przez nas wydarzenia. Realizuje ona zaproponowaną przez nas dodatkową funkcjonalność programu.
