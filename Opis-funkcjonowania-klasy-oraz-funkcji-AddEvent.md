@@ -7,7 +7,7 @@ Ponadto funkcja ta dodaje utworzony obiekt klasy do listy event. Rozwiązanie to
 Podczas iterowania po utworzonych obiektach i potrzebie "dostania się" do poszczególnego atrybutu należy używać nazw kwalifikowanych, np.:
 
 
-` for el in event:
+  for el in event:
 
      el.name_event # dostęp do nazwy wydarzenia
 
