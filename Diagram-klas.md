@@ -1,1 +1,1 @@
-![](https://github.com/ppiwonski/Projekt-kalendarza-NPG2020/blob/master/diagramUML.PNG)
+![](https://github.com/ppiwonski/Projekt-kalendarza-NPG2020/blob/master/DiagramUML.PNG)
