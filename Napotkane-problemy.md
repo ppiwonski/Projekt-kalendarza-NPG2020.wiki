@@ -13,3 +13,8 @@ Efektem czego nastąpił kontakt mailowy  z wykładowcą jak rozwiązać problem
 Problem z przechowywaniem utworzonych obiektów(wydarzeń). Po skonsultowaniu z prowadzącym kurs programowania zastosowanie listy event która pozwala na przechowywanie utworzonych wydarzeń.
 
 ***
+
+4. Nie opisany sposób wywołania funkcji CountdownDays(), przez co pozostali członkowie projektu nie mogli w szybki sposób z niej korzystać. Rozwiązaniem problemy było dodanie w dokumentacji sposobu wywołania funkcji CountdownDays().
+
+***
+
