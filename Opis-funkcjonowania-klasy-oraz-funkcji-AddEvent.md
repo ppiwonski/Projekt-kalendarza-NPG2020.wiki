@@ -18,6 +18,6 @@ Podczas iterowania po utworzonych obiektach i potrzebie "dostania się" do poszc
   Funkcja [CoutdownDays](https://github.com/ppiwonski/Projekt-kalendarza-NPG2020/blob/master/Class.py) pozwala na odliczanie dni do wybranego przez nas wydarzenia. Realizuje ona zaproponowaną przez nas dodatkową funkcjonalność programu.
   Dostęp do funkcji w programie jest możliwy, przez wykorzystanie listy event, np.:
 
-   import Class
-   for e in Class.event:
-       print(e.CountdownDays())
+    import Class
+    for e in Class.event:
+        print(e.CountdownDays())
