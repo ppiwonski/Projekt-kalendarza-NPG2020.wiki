@@ -1,5 +1,8 @@
 # Zakres prac i cel projektu:
 
+**Autorzy:** Jakub Grzyb, Piotr Piwoński, Tomasz Bednorz
+
+
 ## Udziały:
 
  **Jakub Grzyb:**
