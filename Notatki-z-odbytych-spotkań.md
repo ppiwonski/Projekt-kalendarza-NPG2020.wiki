@@ -18,8 +18,15 @@ Spotkanie na platformie Discord. Omówienie realizacji projektu. Przedstawienie 
 spotkanie na platformie Discord. Podzielenie się uwagami na temat napisanych funkcji programu. Omówienie ram czasowych projektu, możliwy termin oddania. 
 
 ***
-4. 12.06.2020
+5. 12.06.2020
 
 Spotkanie na platformie Discord. Rozdzielono ostatnie zadania związane z projektem. Poszczególne osoby wykonują kolejno: plik main do aplikacji kalendarza, funkcjonalności związane z obsługą plików txt, oraz dokumentację projektu.
+
+***
+6. 23.06.2020
+
+Spotkanie na platformie Discord. Omówiliśmy utworzoną funkcję main, przedyskutowaliśmy brakujące elementy dokumentacji oraz ustaliliśmy co musimy dodać do dokumentacji przez zakończeniem projektu.
+
+***
 
 
