@@ -18,8 +18,8 @@
 
  **Tomasz Bednorz:**
 
-
-
+1. Utworzenie funkcji edytującej wydarzenia oraz funkcji usuwającej wydarzenia.
+2. Utworzenie pliku main, będącego interfejsem kalendarza.
 
 Ponadto każdy  z nas był odpowiedzialny z dokumentację swojej części programu. Wspólnie tworzyliśmy m. in. analizę ryzyka, wykres gantta oraz inne aspekty dokumentacji.
 
