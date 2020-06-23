@@ -6,7 +6,7 @@ Plik [main](https://github.com/ppiwonski/Projekt-kalendarza-NPG2020/blob/master/
 1 - dodaj wydarzenie,
 2 - usuń wydarzenie,
 3 - edytuj wydarzenie,
-4 - odliczaj czas do wydarzenie,
+4 - wypisz określoną ilość wydarzeń od daty (wypisuje czas od / do wydarzenia),
 5 - zamknij kalendarz.
 W sytuacji wpisania nie obsługiwanego znaku/ ciągu znaków zostanie wyświetlony odpowiedni komunikat.
 
