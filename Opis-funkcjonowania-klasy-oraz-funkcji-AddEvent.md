@@ -12,7 +12,7 @@ Podczas iterowania po utworzonych obiektach i potrzebie "dostania się" do poszc
        el.place_event #dostęp do miejsca wydarzenia
        el.date_event #dostęp do daty wydarzenia
 
-
+Funkcja [CountDays](https://github.com/ppiwonski/Projekt-kalendarza-NPG2020/blob/master/Class.py) odpowiada za odliczenie dni od maksymalnej istniejącej daty, stosowana jest przy sortowaniu wydarzeń potrzebnych do wypisania.
 
 
   Funkcja [CoutdownDays](https://github.com/ppiwonski/Projekt-kalendarza-NPG2020/blob/master/Class.py) pozwala na odliczanie dni do wybranego przez nas wydarzenia. Realizuje ona zaproponowaną przez nas dodatkową funkcjonalność programu.
