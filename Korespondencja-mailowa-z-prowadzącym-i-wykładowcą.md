@@ -64,9 +64,9 @@ Z poważaniem
 
 ***
 
-3.Mail z dnia 27.04.2020 (do bauer@agh.edu.pl)
+3.Mail z dnia 05.05.2020 (do pkad.inpg@gmail.com)
 
-Powiadomienie wykładowcy o braku kontaktu z prowadzącym. Prośba o materiały dodatkowe na temat języka Python.
+Pytanie od działanie funkcjonalności.
 
 
 > Szanowny Panie,
@@ -89,6 +89,47 @@ Z poważaniem
 Piotr Kadłuczka
 
 ***
+4.Mail z dnia 12.06.2020 (do pkad.inpg@gmail.com)
 
+Pytanie o termin oddania projektu
+
+> Szanowny Panie,
+> Zwracam się z pytaniem, czy możliwy jest termin oddania projektu z
+> narzędzi pracy grupowej 30.06.2020r? Czy musimy wyrobić się z
+oddaniem
+do dnia 21.06 (zakończenie zajęć semestru letniego)?
+Proponujemy termin po zakończeniu zajęć ponieważ w tygodniu
+15-21.06
+każdy z nas ma w inny dzień egzamin i nie mielibyśmy jak ustalić
+jednego
+terminu.
+> Jeżeli możliwy byłoby termin oddania 30.06 dokładną godzinę
+oddania
+projektu ustalilibyśmy z Panem w dalszej korespondencji.
+
+Odpowiedź z dnia 15.06.2020
+
+> Dzień dobry,
+Ze względu na wspólne ustalenia z drem Bauerem termin 30.6 jest
+akceptowalny.
+Z poważaniem
+Piotr Kadłuczka
+
+***
+5. Mail z dnia 24.06.2020r. (do pkad.inpg@gmail.com)
+
+Ustalenie godziny spotkania.
+
+> Szanowny Panie,
+Piszę do Pana w kwestii ustalenia godziny spotkania, na którym chcemy oddać projekt. We wcześniejszej korespondencji potwierdził Pan, że możemy oddać projekt 30.06.2020r. Jako grupa proponujemy godzinę 13:00 lub późniejsze (po 13 wszyscy z grupy jesteśmy dyspozycyjni). Czy odpowiada Panu któraś z tych godzin?
+Przesyłam Panu też jeszcze raz linki do narzędzi z których korzystaliśmy podczas projektu:
+Github:
+https://github.com/ppiwonski/Projekt-kalendarza-NPG2020/wiki/Karta-projektu
+Trello:
+https://trello.com/b/bMPnJh7e/npg-projekt-kalendarza
+Slack:
+https://app.slack.com/client/T010SH6Q16K/C010QQ06HFS
+Do wszystkich powyższych platform został Pan wcześniej zaproszony.
+Mamy też pytanie organizacyjne. Spotkanie odbędzie się na MS Teams? Czy Pan utworzy spotkanie czy my we własnym zakresie mamy je utworzyć i Pana zaprosić? Pytamy ponieważ nie mamy dużego  doświadczenia z tą platformą. I ostatnie pytanie czy Teams pozwala na udostępnianie przez wszystkich którzy są na spotkaniu, pytamy ponieważ chcemy udostępniać prezentację.
 
 
