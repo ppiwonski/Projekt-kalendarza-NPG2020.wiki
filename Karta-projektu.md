@@ -52,4 +52,4 @@ Celem naszego projektu było stworzenie aplikacji kalendarza w języku Python, k
 
 Ponadto po stworzeniu każdej z funkcji dokonywaliśmy testów aby każda część kodu był kompatybilna z całością.
 
-Wykres gantta prezentuje fazy projektu
+[Wykres gantta](https://github.com/ppiwonski/Projekt-kalendarza-NPG2020/blob/master/Gantt.PNG) prezentuje fazy projektu
