@@ -133,3 +133,14 @@ Do wszystkich powyższych platform został Pan wcześniej zaproszony.
 Mamy też pytanie organizacyjne. Spotkanie odbędzie się na MS Teams? Czy Pan utworzy spotkanie czy my we własnym zakresie mamy je utworzyć i Pana zaprosić? Pytamy ponieważ nie mamy dużego  doświadczenia z tą platformą. I ostatnie pytanie czy Teams pozwala na udostępnianie przez wszystkich którzy są na spotkaniu, pytamy ponieważ chcemy udostępniać prezentację.
 
 
+Odpowiedź z dnia 25.06.2020r.
+> Dzień dobry,
+termin 30.06.20 godz. 13.00 mi odpowiada.
+Spotkanie odbędzie się na MSTeams - jest utworzony kanał NPG-laboratorium, więc wystarczy tak wejść.
+Wszyscy są tam dodani do grupy, a jak by były jakieś problemy to dostęp dostaną Państwo linkiem.
+Proszę uruchomić wcześniej aplikację, aby można ją było zaprezentować (udostępnia się okno otwartych aplikacji z menu Teams).
+Z poważaniem
+Piotr Kadłuczka
+
+***
+
