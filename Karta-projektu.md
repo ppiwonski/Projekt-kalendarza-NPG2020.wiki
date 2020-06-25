@@ -17,6 +17,7 @@
 1. Utworzenie klasy przechowywującej utworzone wydarzenia.
 2. Funkcja dodająca nowe wydarzenie, funkcja odliczająca dni do wydarzenia.
 3. Stworzenie prezentacji na zakończenie projektu.
+4. Kontakt z prowadzącym.
 
 
  **Tomasz Bednorz:**
