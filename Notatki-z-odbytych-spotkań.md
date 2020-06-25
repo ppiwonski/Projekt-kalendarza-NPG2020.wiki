@@ -28,5 +28,8 @@ Spotkanie na platformie Discord. Rozdzielono ostatnie zadania związane z projek
 Spotkanie na platformie Discord. Omówiliśmy utworzoną funkcję main, przedyskutowaliśmy brakujące elementy dokumentacji oraz ustaliliśmy co musimy dodać do dokumentacji przez zakończeniem projektu.
 
 ***
+7. 25.06.2020
 
+Spotkanie na platformie Discord. Przetestowaliśmy napisaną aplikację kalendarza. Wykryliśmy błędy do poprawienia oraz omówiliśmy podpunkty prezentacji kończącej projekt.
 
+***
