@@ -1,4 +1,4 @@
-Funkcja PressEnter() wyświetla komunikat „Aby kontynuować, naciśnij Enter” czekając, aż użytkownik zdecyduje się przejść dalej. Funkcja jest używana prawie zawsze wtedy, gdzie na ekranie wyświetlany jest komunikat.
+Funkcja PressEnter() wyświetla komunikat „Aby kontynuować, naciśnij Enter” czekając, aż użytkownik zdecyduje się przejść dalej. Funkcja ta jest używana, kiedy na ekranie wyświetlany jest komunikat.
 
 Funkcja ClearScreen() zawiera komendę os.system(‘cls’) – czyści aktualną zawartość ekranu konsoli.
 
