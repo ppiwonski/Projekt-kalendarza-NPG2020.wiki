@@ -14,7 +14,8 @@ Problem z przechowywaniem utworzonych obiektów(wydarzeń). Po skonsultowaniu z 
 
 ***
 
-4. Nie opisany sposób wywołania funkcji CountdownDays(), przez co pozostali członkowie projektu nie mogli w szybki sposób z niej korzystać. Rozwiązaniem problemy było dodanie w dokumentacji sposobu wywołania funkcji CountdownDays().
+4.
+Nie opisany sposób wywołania funkcji CountdownDays(), przez co pozostali członkowie projektu nie mogli w szybki sposób z niej korzystać. Rozwiązaniem problemy było dodanie w dokumentacji sposobu wywołania funkcji CountdownDays().
 
 ***
 
