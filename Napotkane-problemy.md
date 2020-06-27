@@ -3,7 +3,7 @@ Brak możliwości skomunikowania się z członkiem zespołu (Zuzanna Zielińska)
 
 ***
 2.
-Problem z przechowywaniem utworzonych obiektów(wydarzeń). Po skonsultowaniu z prowadzącym kurs programowania zastosowanie listy event która pozwala na przechowywanie utworzonych wydarzeń.
+Problem z przechowywaniem utworzonych obiektów (wydarzeń). Po skonsultowaniu z prowadzącym kurs programowania zastosowanie listy event która pozwala na przechowywanie utworzonych wydarzeń.
 
 ***
 3.
