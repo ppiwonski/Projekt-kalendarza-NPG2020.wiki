@@ -33,3 +33,9 @@ Spotkanie na platformie Discord. Omówiliśmy utworzoną funkcję main, przedysk
 Spotkanie na platformie Discord. Przetestowaliśmy napisaną aplikację kalendarza. Wykryliśmy błędy do poprawienia oraz omówiliśmy podpunkty prezentacji kończącej projekt.
 
 ***
+8. 27.06.2020
+
+Spotkanie na platformie Discord. Przedstawienie ostatecznej formy aplikacji kalendarza. Omówienie sposobu prezentacji projektu.
+
+***
+
