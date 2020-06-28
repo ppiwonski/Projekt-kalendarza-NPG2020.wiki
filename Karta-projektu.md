@@ -9,7 +9,7 @@
 
 1. Utworzenie funkcjonalności: wypisywanie n kolejnych wydarzeń od podanej daty.
 2. Utworzenie funkcji zapisujących zawartość kalendarza do pliku tekstowego, oraz odczytujących tę zawartość po ponownym otwarciu programu.
-3. Utworzenie kilku funkcjonalności obecnych w main - m.in. "Aby kontynuować, naciśnij enter", czy funkcji czyszczącej ekran.
+3. Utworzenie kilku funkcjonalności obecnych w main - m.in. "Aby zapisać zmiany i kontynuować, naciśnij Enter", czy funkcji czyszczącej ekran.
 
 
  **Piotr Piwoński:**
