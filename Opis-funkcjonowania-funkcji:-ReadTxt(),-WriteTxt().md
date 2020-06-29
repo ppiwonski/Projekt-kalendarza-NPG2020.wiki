@@ -1,4 +1,0 @@
-
- Funkcja WriteTxt() zapisuje aktualną zawartość listy event[] zawierającej wydarzenia, do pliku tekstwego. Plik tekstowy znajduje się w tej samej lokalizacji, co plik .py wywołujący funkcję. Jeśli plik nir istnieje, tworzony jest nowy pusty plik tekstowy.
-
- Funkcja ReadTxt() odczytuje zawartość pliku tekstowego, a jeżeli nie istnieje, tworzy pusty plik tekstowy i wypisuje odpowiedni komunikat. Funkcja ta zabezpieczona jest na wypadek, gdyby użytkownik zmodyfikował ręcznie zawartość pliku tekstowego, uniemożliwiając odczyt zawartości - funkcja wyświetla odpowiedni komunikat i tworzy nowy pusty plik tekstowy.
